@@ -22,7 +22,7 @@
 - ST-Link Virtual COM Port duomenų perdavimui į kompiuterį
 
  Matavimo principas:
-Talpa matuojama netiesioginiu būdu pagal RC grandinės įkrovimo laiką. Mikrovaldiklis įkrauna kondensatorių per žinomos varžos rezistorių ir matuoja laiką, per kurį ADC įėjimo įtampa pasiekia nustatytą slenkstinę reikšmę. Pagal šį laiką apskaičiuojama kondensatoriaus talpa.
+Talpa matuojama netiesioginiu būdu pagal RC grandinės įkrovimo laiką. Mikrovaldiklis įkrauna kondensatorių per žinomos varžos rezistorių (100kOhm) ir matuoja laiką, per kurį ADC įėjimo įtampa pasiekia nustatytą slenkstinę reikšmę. Pagal šį laiką apskaičiuojama kondensatoriaus talpa.
 
 Naudojama formulė:
 C = t / (R · k)
@@ -30,7 +30,7 @@ C = t / (R · k)
  C – kondensatoriaus talpa;
  t – laikas, per kurį ADC reikšmė pasiekia slenkstį;
  R – matavimo rezistoriaus varža;
-k = -ln(1 - ADC_THRESHOLD / ADC_MAX_VALUE).
+k = -ln(1 - ADC_THRESHOLD / ADC_MAX_VALUE) skaiciavimas.
 
 Duomenų perdavimas:
 
